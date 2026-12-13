@@ -1,0 +1,6 @@
+{
+  "name": "Motion Studio Pro",
+  "description": "Professional multi-layer mobile video editing and motion graphics studio with keyframe animation, visual effects, vector graphics, audio editing, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
