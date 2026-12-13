@@ -1,0 +1,12 @@
+{
+  "format": "MotionStudioWebProject",
+  "version": 1,
+  "name": "My Motion Project",
+  "duration": 10000,
+  "settings": {
+    "fps": "30",
+    "resolution": "1080p",
+    "bg": "#171b2a"
+  },
+  "layers": []
+}
